@@ -1,0 +1,24 @@
+<div class="card">
+  <h2>Registrar nuevo curso</h2>
+
+  <input
+    type="text"
+    placeholder="Nombre del curso"
+    [(ngModel)]="nombre"
+  />
+
+  <input
+    type="number"
+    placeholder="Duración (horas)"
+    [(ngModel)]="duracion"
+    min="1"
+  />
+
+  <select [(ngModel)]="nivel">
+    <option value="Básico">Básico</option>
+    <option value="Intermedio">Intermedio</option>
+    <option value="Avanzado">Avanzado</option>
+  </select>
+
+  <button (click)="agregar()">Agregar curso</button>
+</div>

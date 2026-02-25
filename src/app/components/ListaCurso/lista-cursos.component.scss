@@ -1,0 +1,101 @@
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  h2 {
+    margin: 0 0 20px;
+    font-size: 1.2rem;
+    color: #333;
+  }
+}
+
+.empty {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 20px 0;
+}
+
+.curso-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+
+  .info {
+    h3 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+      color: #222;
+    }
+
+    p {
+      margin: 0 0 8px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  }
+
+  .acciones {
+    display: flex;
+    gap: 8px;
+  }
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-right: 6px;
+
+  &.activo {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+  }
+
+  &.inactivo {
+    background-color: #fce4ec;
+    color: #c62828;
+  }
+
+  &.nivel {
+    background-color: #e3f2fd;
+    color: #1565c0;
+  }
+}
+
+button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+
+  &:hover {
+    opacity: 0.85;
+  }
+
+  &.btn-desactivar {
+    background-color: #ff9800;
+    color: #fff;
+  }
+
+  &.btn-activar {
+    background-color: #4caf50;
+    color: #fff;
+  }
+
+  &.btn-eliminar {
+    background-color: #f44336;
+    color: #fff;
+  }
+}
